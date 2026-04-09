@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>YouMusic - Musiqa</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background: #030303; color: white; display: flex; }
+        .sidebar { width: 240px; background: #030303; height: 100vh; position: fixed; padding: 1rem; }
+        .logo { font-size: 1.5rem; font-weight: bold; color: #f00; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 8px; }
+        .menu { list-style: none; }
+        .menu li { padding: 0.8rem 1rem; cursor: pointer; border-radius: 10px; margin-bottom: 0.3rem; }
+        .menu li:hover, .menu li.active { background: #272727; }
+        .menu li span { margin-right: 10px; }
+        .main { margin-left: 240px; flex: 1; padding: 1rem; }
+        .header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; }
+        .search { background: #121212; border: 1px solid #303030; padding: 0.8rem 1rem; border-radius: 20px; width: 400px; color: white; }
+        .user { width: 30px; height: 30px; background: #f00; border-radius: 50%; }
+        h2 { margin-bottom: 1rem; font-size: 1.3rem; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+        .card { background: #181818; padding: 1rem; border-radius: 10px; cursor: pointer; transition: 0.3s; }
+        .card:hover { background: #252525; }
+        .card-img { font-size: 4rem; text-align: center; margin-bottom: 0.5rem; }
+        .card h3 { font-size: 0.9rem; margin-bottom: 0.3rem; }
+        .card p { color: #aaa; font-size: 0.8rem; }
+        .player { position: fixed; bottom: 0; left: 0; right: 0; background: #1f1f1f; padding: 0.8rem 2rem; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid #303030; }
+        .player-info { display: flex; align-items: center; gap: 1rem; }
+        .player-img { font-size: 2rem; }
+        .player-controls button { background: none; border: none; color: white; font-size: 1.2rem; margin: 0 0.5rem; cursor: pointer; }
+        .play-btn { background: white; color: black; width: 40px; height: 40px; border-radius: 50%; }
+        .progress { width: 50%; height: 4px; background: #555; border-radius: 2px; }
+        .progress-bar { height: 100%; background: #f00; width: 30%; border-radius: 2px; }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo">▶️ YouMusic</div>
+        <ul class="menu">
+            <li class="active"><span>🏠</span> Bosh Sahifa</li>
+            <li><span>🎵</span> Kutubxona</li>
+            <li><span>🔥</span> Trendlar</li>
+            <li><span>🎧</span> Pleylistlar</li>
+            <li><span>👤</span> Profil</li>
+        </ul>
+    </div>
+    <div class="main">
+        <div class="header">
+            <input type="text" class="search" placeholder="Qidirish...">
+            <div class="user"></div>
+        </div>
+        <h2>🎶 So'nggi qo'shiqlar</h2>
+        <div class="grid">
+            <div class="card"><div class="card-img">🎵</div><h3>Yangi Kun</h3><p>Aziz Botan</p></div>
+            <div class="card"><div class="card-img">🎶</div><h3>Orzular</h3><p>Sherali</p></div>
+            <div class="card"><div class="card-img">🎤</div><h3>Ko'Chat</h3><p>Bojan</p></div>
+            <div class="card"><div class="card-img">🎸</div><h3>Yurak</h3><p>Benom</p></div>
+            <div class="card"><div class="card-img">🎹</div><h3>Hayot</h3><p>Rayhon</p></div>
+            <div class="card"><div class="card-img">🎧</div><h3>Sen</h3><p>Dilshod</p></div>
+        </div>
+        <h2>🔥 Trendlar</h2>
+        <div class="grid">
+            <div class="card"><div class="card-img">🏆</div><h3>Top 50</h3><p>O'zbekiston</p></div>
+            <div class="card"><div class="card-img">🔥</div><h3>Viral</h3><p>Ko'p tinglangan</p></div>
+            <div class="card"><div class="card-img">🆕</div><h3>Yangi</h3><p>Bu hafta</p></div>
+            <div class="card"><div class="card-img">💃</div><h3>Zumba</h3><p>Fitness</p></div>
+        </div>
+    </div>
+    <div class="player">
+        <div class="player-info">
+            <div class="player-img">🎵</div>
+            <div><h4>Yangi Kun</h4><p style="color:#aaa;font-size:0.8rem;">Aziz Botan</p></div>
+        </div>
+        <div class="player-controls">
+            <button>⏮</button>
+            <button class="play-btn">▶</button>
+            <button>⏭</button>
+        </div>
+        <div class="progress"><div class="progress-bar"></div></div>
+    </div>
+</body>
+</html>
